@@ -1,0 +1,189 @@
+.productSection {
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.leftSide {
+  width: 55%;
+  display: flex;
+  gap: 20px;
+  position: sticky;
+  top: 20px;
+  align-self: flex-start;
+}
+
+.thumbnailContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.thumbnailContainer img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.imageContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageContainer img {
+  width: 100%;
+  min-width: 410px;
+  max-width: 600px;
+  max-height: 600px;
+  object-fit: contain;
+}
+
+.rightSide {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.category {
+  color: #666;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.rightSide h1 {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.price {
+  font-size: 38px;
+  color: #b12704;
+  margin: 0;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.description h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.description p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.BtnDiv {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.rightSide button {
+  width: 250px;
+  height: 48px;
+  border: none;
+  border-radius: 25px;
+  background-color: #ffd814;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.rightSide button:hover {
+  background-color: #f7ca00;
+}
+
+.rightSide button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+
+.loading,
+.notFound {
+  min-height: 500px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+@media (max-width: 1023px) {
+  .productSection {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .leftSide,
+  .rightSide {
+    width: 100%;
+  }
+
+  .leftSide {
+    position: static;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .imageContainer img {
+    min-width: 300px;
+    max-width: 80%;
+  }
+
+  .thumbnailContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .thumbnailContainer img {
+    height: 50px;
+    width: 50px;
+  }
+
+  .rightSide h1 {
+    font-size: 26px;
+  }
+
+  .price {
+    font-size: 32px;
+  }
+
+  .BtnDiv {
+    flex-direction: column;
+  }
+
+  .rightSide button {
+    width: 100%;
+  }
+}

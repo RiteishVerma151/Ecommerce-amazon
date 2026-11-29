@@ -1,0 +1,384 @@
+.MainCnt {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  background-color: #fff;
+}
+
+.loading {
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #333;
+}
+
+.filtersCnt {
+  width: 260px;
+  min-width: 260px;
+  padding: 20px;
+  background-color: #fff;
+  border-right: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.filterHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ddd;
+}
+
+.filterTitle {
+  display: flex;
+  align-items: center;
+}
+
+.filterHeader h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #111;
+}
+
+.clearBtn {
+  border: none;
+  background: transparent;
+  color: #0066c0;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clearBtn:hover {
+  text-decoration: underline;
+}
+
+.filterSection {
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.filterSection:last-child {
+  border-bottom: none;
+}
+
+.filterSection h3 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  color: #111;
+}
+
+.categoryList,
+.priceOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.checkboxLabel,
+.priceOptions label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.checkboxLabel input,
+.priceOptions input {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.sortSelect {
+  width: 100%;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  background-color: #fff;
+  font-size: 14px;
+  color: #222;
+  cursor: pointer;
+}
+
+.mobileCloseBtn,
+.mobileFilterActions,
+.mobileFilterBar {
+  display: none;
+}
+
+.AllProductsCnt {
+  flex: 1;
+  min-width: 0;
+  padding: 0 25px 40px;
+}
+
+.headers {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.headers h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  color: #111;
+}
+
+.headers p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.mobileSort {
+  display: none;
+}
+
+.noProducts {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.noProducts h2 {
+  margin: 0;
+  color: #222;
+}
+
+.noProducts p {
+  margin: 0;
+  color: #666;
+}
+
+.noProducts button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffd814;
+  color: #111;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .filtersCnt {
+    width: 220px;
+    min-width: 220px;
+    padding: 16px;
+  }
+
+  .AllProductsCnt {
+    padding: 0 18px 30px;
+  }
+
+  .headers h2 {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 700px) {
+  .MainCnt {
+    display: block;
+  }
+
+  .mobileFilterBar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    box-sizing: border-box;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+
+  .mobileFilterBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border: 1px solid #222;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #111;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .mobileFilterBtn svg {
+    font-size: 17px;
+  }
+
+  .mobileFilterBar > span {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .filtersCnt {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    min-width: 0;
+    height: 100dvh;
+    box-sizing: border-box;
+    padding: 0;
+    background-color: #fff;
+    border: none;
+    z-index: 1000;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition:
+      transform 0.25s ease,
+      visibility 0.25s ease;
+  }
+
+  .mobileFiltersOpen {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .filterHeader {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    padding: 15px 16px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .filterTitle {
+    gap: 12px;
+  }
+
+  .filterHeader h2 {
+    font-size: 20px;
+  }
+
+  .mobileCloseBtn {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background-color: #fff;
+    font-size: 19px;
+    cursor: pointer;
+  }
+
+  .filterSection {
+    padding: 18px 16px;
+  }
+
+  .mobileFilterActions {
+    display: block;
+    position: sticky;
+    bottom: 0;
+    padding: 12px 16px;
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+    z-index: 5;
+  }
+
+  .mobileFilterActions button {
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 22px;
+    background-color: #ffd814;
+    color: #111;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .AllProductsCnt {
+    width: 100%;
+    padding: 0 12px 30px;
+    box-sizing: border-box;
+  }
+
+  .headers {
+    min-height: 75px;
+    padding: 12px 3px;
+    box-sizing: border-box;
+  }
+
+  .headers h2 {
+    font-size: 19px;
+  }
+
+  .headers p {
+    font-size: 13px;
+  }
+
+  .mobileSort {
+    display: block;
+    width: 150px;
+    height: 36px;
+    padding: 0 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 500px) {
+  .mobileFilterBar {
+    padding: 10px 12px;
+  }
+
+  .mobileFilterBtn {
+    padding: 8px 15px;
+    font-size: 13px;
+  }
+
+  .mobileSort {
+    width: 135px;
+    font-size: 11px;
+  }
+
+  .headers {
+    gap: 8px;
+  }
+
+  .headers h2 {
+    font-size: 17px;
+  }
+
+  .headers p {
+    font-size: 12px;
+  }
+
+  .AllProductsCnt {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}

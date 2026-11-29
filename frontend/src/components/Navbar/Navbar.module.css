@@ -1,0 +1,530 @@
+.navbar {
+  width: 100%;
+  min-height: 60px;
+
+  background-color: #131921;
+  color: white;
+
+  padding: 0 12px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  box-sizing: border-box;
+}
+
+.logo {
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 8px;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+}
+
+.logo img {
+  width: auto;
+  height: 100%;
+
+  max-width: 110px;
+
+  object-fit: contain;
+}
+
+.location {
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 8px;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+}
+
+.locationIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-right: 4px;
+
+  font-size: 16px;
+}
+
+.locationContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  white-space: nowrap;
+}
+
+.locationContent > p {
+  margin: 0;
+
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.locationContent > h3 {
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.searchCnt {
+  height: 40px;
+
+  flex: 1;
+  min-width: 150px;
+
+  display: flex;
+  flex-direction: row;
+
+  gap: 0;
+
+  margin: 0 8px;
+}
+
+.searchCnt > input {
+  height: 40px;
+
+  width: 100%;
+  min-width: 0;
+
+  flex: 1;
+
+  border: none;
+  outline: none;
+
+  padding: 0 12px;
+
+  background-color: white;
+  color: #111;
+
+  font-size: 15px;
+
+  border-radius: 5px 0 0 5px;
+
+  box-sizing: border-box;
+}
+
+.searchCnt > input::placeholder {
+  color: #777;
+}
+
+.searchCnt > button {
+  height: 40px;
+
+  width: 50px;
+  min-width: 50px;
+
+  margin: 0;
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background-color: #febd69;
+  color: #111;
+
+  border-radius: 0 5px 5px 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  flex-shrink: 0;
+}
+
+.searchCnt > button:hover {
+  background-color: #f3a847;
+}
+
+.searchCnt > button svg {
+  font-size: 18px;
+}
+
+.acc {
+  height: 45px;
+
+  min-width: 125px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 0 8px;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+.acc > p {
+  margin: 0;
+
+  padding-left: 2px;
+
+  font-size: 12px;
+  line-height: 14px;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.accSelect {
+  width: 100%;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background-color: #131921;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  min-width: 0;
+}
+
+.returns {
+  height: 45px;
+
+  min-width: 70px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 0 8px;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+.returns > p {
+  margin: 0;
+
+  font-size: 12px;
+  line-height: 14px;
+
+  white-space: nowrap;
+}
+
+.returns > h4 {
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 16px;
+
+  white-space: nowrap;
+}
+
+.cart {
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 0 8px;
+
+  flex-shrink: 0;
+
+  cursor: pointer;
+
+  box-sizing: border-box;
+}
+
+.cart svg {
+  font-size: 28px;
+}
+
+.cart p {
+  margin: 0;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.hover:hover {
+  outline: 1px solid white;
+  border-radius: 2px;
+}
+
+.navBottom {
+  width: 100%;
+  height: 40px;
+
+  background-color: #232f3e;
+  color: white;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 16px;
+
+  box-sizing: border-box;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: none;
+}
+
+.navBottom::-webkit-scrollbar {
+  display: none;
+}
+
+.navBottom > ul {
+  height: 100%;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+
+  display: flex;
+  align-items: center;
+
+  gap: 4px;
+
+  white-space: nowrap;
+}
+
+.navBottom > ul > li {
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 10px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  box-sizing: border-box;
+}
+
+.navBottom > ul > li:hover {
+  outline: 1px solid white;
+  border-radius: 2px;
+}
+
+@media (max-width: 1100px) {
+  .location {
+    display: none;
+  }
+
+  .searchCnt {
+    margin-left: 4px;
+    margin-right: 4px;
+  }
+
+  .acc {
+    min-width: 110px;
+  }
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 8px;
+
+    flex-wrap: wrap;
+
+    row-gap: 8px;
+  }
+
+  .logo {
+    height: 40px;
+
+    padding: 0 5px;
+  }
+
+  .logo img {
+    max-width: 90px;
+  }
+
+  .searchCnt {
+    order: 3;
+
+    flex-basis: 100%;
+
+    width: 100%;
+    min-width: 0;
+
+    margin: 0;
+
+    height: 40px;
+  }
+
+  .acc {
+    margin-left: auto;
+
+    min-width: 105px;
+  }
+
+  .returns {
+    min-width: 65px;
+  }
+
+  .cart {
+    padding: 0 6px;
+  }
+
+  .navBottom {
+    padding: 0 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    min-height: 105px;
+
+    padding: 7px;
+
+    gap: 4px;
+  }
+
+  .logo {
+    height: 38px;
+
+    padding: 0 4px;
+  }
+
+  .logo img {
+    max-width: 78px;
+  }
+
+  .acc {
+    height: 40px;
+
+    min-width: 85px;
+
+    padding: 0 4px;
+  }
+
+  .acc > p {
+    display: none;
+  }
+
+  .accSelect {
+    font-size: 12px;
+  }
+
+  .returns {
+    display: none;
+  }
+
+  .cart {
+    height: 40px;
+
+    padding: 0 5px;
+  }
+
+  .cart p {
+    display: none;
+  }
+
+  .cart svg {
+    font-size: 24px;
+  }
+
+  .searchCnt {
+    height: 40px;
+  }
+
+  .searchCnt > input {
+    font-size: 14px;
+
+    padding: 0 10px;
+  }
+
+  .searchCnt > button {
+    width: 45px;
+    min-width: 45px;
+  }
+
+  .navBottom {
+    height: 42px;
+
+    padding: 0 5px;
+  }
+
+  .navBottom > ul {
+    gap: 2px;
+  }
+
+  .navBottom > ul > li {
+    height: 36px;
+
+    padding: 0 9px;
+
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 400px) {
+  .navbar {
+    min-height: 102px;
+  }
+
+  .logo img {
+    max-width: 68px;
+  }
+
+  .acc {
+    min-width: 72px;
+  }
+
+  .accSelect {
+    font-size: 11px;
+  }
+
+  .cart svg {
+    font-size: 22px;
+  }
+
+  .searchCnt > button {
+    width: 42px;
+    min-width: 42px;
+  }
+
+  .navBottom > ul > li {
+    padding: 0 8px;
+
+    font-size: 12px;
+  }
+}

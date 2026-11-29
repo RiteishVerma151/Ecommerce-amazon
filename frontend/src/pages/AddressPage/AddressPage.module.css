@@ -1,0 +1,348 @@
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.topSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.topSection h1 {
+  color: #111827;
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.topSection p {
+  color: #6b7280;
+}
+
+.addButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: #ff9900;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.addButton:hover {
+  background: #e88a00;
+}
+
+.formCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 26px;
+  margin-bottom: 28px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.formHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.formHeader h2 {
+  color: #111827;
+}
+
+.formHeader button {
+  border: none;
+  background: transparent;
+  font-size: 1.7rem;
+  color: #6b7280;
+  cursor: pointer;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.field label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.field input {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.field input:focus {
+  border-color: #ff9900;
+}
+
+.fullField {
+  grid-column: 1 / -1;
+}
+
+.addressType {
+  margin-top: 22px;
+}
+
+.addressType > label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+.typeOptions {
+  display: flex;
+  gap: 25px;
+}
+
+.typeOptions label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #374151;
+  cursor: pointer;
+}
+
+.typeOptions svg {
+  color: #ff9900;
+}
+
+.defaultAddress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #374151;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.saveButton {
+  margin-top: 22px;
+  border: none;
+  background: #ff9900;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saveButton:hover {
+  background: #e88a00;
+}
+
+.saveButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.addressGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.addressCard {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 22px;
+  transition: 0.2s;
+}
+
+.addressCard:hover {
+  border-color: #ff9900;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.addressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.type {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.type svg {
+  color: #ff9900;
+}
+
+.defaultBadge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #ecfdf5;
+  color: #047857;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.addressCard h3 {
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.addressLine {
+  color: #4b5563;
+  line-height: 1.5;
+  font-size: 0.92rem;
+}
+
+.mobile {
+  margin-top: 15px;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.empty {
+  text-align: center;
+  padding: 70px 20px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.empty > svg {
+  color: #ff9900;
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.empty h2 {
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.empty p {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.empty button {
+  border: none;
+  background: #ff9900;
+  color: #fff;
+  padding: 11px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  color: #6b7280;
+}
+
+.error {
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 7px;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.backButton {
+  display: block;
+  margin: 28px auto 0;
+  border: none;
+  background: transparent;
+  color: #2162a1;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.backButton:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin: 25px auto;
+    padding: 0 14px;
+  }
+
+  .topSection {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .topSection h1 {
+    font-size: 1.6rem;
+  }
+
+  .addButton {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .formGrid,
+  .addressGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .fullField {
+    grid-column: auto;
+  }
+
+  .formCard {
+    padding: 20px 16px;
+  }
+}
+
+.cardActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #eee;
+}
+
+.deleteButton {
+  border: 1px solid #d5d9d9;
+  background: #fff;
+  color: #b12704;
+  padding: 8px 16px;
+  border-radius: 7px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.deleteButton:hover {
+  background: #fff5f3;
+  border-color: #b12704;
+}

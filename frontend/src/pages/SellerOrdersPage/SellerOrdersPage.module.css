@@ -1,0 +1,307 @@
+.page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px 60px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  font-size: 36px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #666;
+  margin: 0;
+}
+
+.orderCount {
+  min-width: 130px;
+  padding: 15px 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.orderCount strong {
+  font-size: 28px;
+  color: #111;
+}
+
+.orderCount span {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #777;
+}
+
+.orders {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 20px 25px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+}
+
+.cardHeader div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cardHeader span {
+  color: #777;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.cardHeader strong {
+  font-size: 14px;
+  font-weight: 500;
+  color: #222;
+}
+
+.productSection {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  border-bottom: 1px solid #eee;
+}
+
+.productSection img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.productInfo h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.productInfo p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.customer {
+  padding: 25px;
+  border-bottom: 1px solid #eee;
+}
+
+.customer h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.customer p {
+  margin: 7px 0;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.customer strong {
+  color: #222;
+}
+
+.statusSection {
+  display: flex;
+  gap: 40px;
+  padding: 25px;
+  border-bottom: 1px solid #eee;
+}
+
+.statusBox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statusBox span {
+  font-size: 13px;
+  color: #777;
+  font-weight: 500;
+}
+
+.statusBox select {
+  min-width: 180px;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  background: #fff;
+  color: #222;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.statusBox select:focus {
+  border-color: #111;
+}
+
+.profitSection {
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+}
+
+.profitSection span {
+  color: #777;
+  font-size: 14px;
+}
+
+.profitSection strong {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.empty {
+  padding: 70px 20px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.empty h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.empty p {
+  color: #666;
+}
+
+.loading {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #555;
+}
+
+@media (max-width: 800px) {
+  .header {
+    align-items: flex-start;
+  }
+
+  .cardHeader {
+    gap: 40px;
+  }
+
+  .statusSection {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .page {
+    margin: 25px auto;
+    padding: 0 15px 40px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .header h1 {
+    font-size: 30px;
+  }
+
+  .orderCount {
+    width: fit-content;
+  }
+
+  .cardHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .productSection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .productInfo {
+    align-items: center;
+  }
+
+  .statusSection {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .statusBox select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .page {
+    padding: 0 10px 30px;
+  }
+
+  .productSection img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .productInfo h2 {
+    font-size: 18px;
+  }
+
+  .customer,
+  .productSection,
+  .statusSection {
+    padding: 20px;
+  }
+}

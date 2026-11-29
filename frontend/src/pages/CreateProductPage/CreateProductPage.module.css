@@ -1,0 +1,114 @@
+.container {
+  width: min(900px, 95%);
+  margin: auto;
+  padding: 40px 0;
+}
+
+.container h1 {
+  margin-bottom: 30px;
+}
+
+.container form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  font-size: 22px;
+  margin: 0 0 5px;
+}
+
+.card input,
+.card select,
+.card textarea {
+  width: 100%;
+  padding: 12px;
+
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+
+  outline: none;
+
+  font-size: 15px;
+
+  box-sizing: border-box;
+}
+
+.card input:focus,
+.card select:focus,
+.card textarea:focus {
+  border-color: #ff9900;
+}
+
+.card textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  border: none;
+  padding: 12px 24px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.primaryBtn {
+  background: #ff9900;
+  color: white;
+}
+
+.primaryBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondaryBtn {
+  background: #e8e8e8;
+  color: #222;
+}
+
+@media (max-width: 768px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+
+  .buttonContainer {
+    flex-direction: column;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    width: 100%;
+  }
+}
