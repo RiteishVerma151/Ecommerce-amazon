@@ -17,7 +17,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://ecommerce-nexora.vercel.app/",
+      "https://ecommerce-nexora.vercel.app",
     ],
     credentials: true,
   }),
