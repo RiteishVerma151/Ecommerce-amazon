@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import {
   FaLocationDot,
@@ -16,46 +17,31 @@ function Navbar() {
   const navigate = useNavigate();
 
   const { user, isAuthenticated, logout } = useAuth();
-
   const [search, setSearch] = useState("");
 
   const role = user?.role;
 
-  const isUser =
-    isAuthenticated && role === "user";
-
-  const isSeller =
-    isAuthenticated && role === "seller";
-
-  const isAdmin =
-    isAuthenticated && role === "admin";
+  const isUser = isAuthenticated && role === "user";
+  const isSeller = isAuthenticated && role === "seller";
+  const isAdmin = isAuthenticated && role === "admin";
 
   const isApprovedSeller =
-    isSeller &&
-    user?.isApprovedByAdmin === true;
+    isSeller && user?.isApprovedByAdmin === true;
 
   const isPendingSeller =
-    isSeller &&
-    user?.isApprovedByAdmin !== true;
+    isSeller && user?.isApprovedByAdmin !== true;
 
   const canUseBuyerFeatures =
-    isUser ||
-    isApprovedSeller ||
-    isPendingSeller;
+    isUser || isApprovedSeller || isPendingSeller;
 
   const handleLogout = async () => {
     try {
       await logout();
-
       toast.success("Logged out successfully.");
-
       navigate("/auth");
     } catch (error) {
       toast.error(
-        getErrorMessage(
-          error,
-          "Failed to logout.",
-        ),
+        getErrorMessage(error, "Failed to logout.")
       );
     }
   };
@@ -70,101 +56,62 @@ function Navbar() {
       return;
     }
 
-    navigate(
-      `/products?search=${encodeURIComponent(value)}`
-    );
+    navigate(`/products?search=${encodeURIComponent(value)}`);
   };
 
   const handleAccountChange = (e) => {
     const value = e.target.value;
 
-    if (value === "profile") {
-      navigate("/profile");
-    }
-
-    if (value === "orders") {
-      navigate("/orders");
-    }
-
-    if (value === "addresses") {
-      navigate("/addresses");
-    }
-
-    if (value === "seller-dashboard") {
-      navigate("/seller/dashboard");
-    }
-
-    if (value === "seller-products") {
-      navigate("/seller/products");
-    }
-
-    if (value === "create-product") {
-      navigate("/products/create");
-    }
-
-    if (value === "seller-orders") {
-      navigate("/seller/orders");
-    }
-
-    if (value === "admin-dashboard") {
-      navigate("/admin/dashboard");
-    }
-
-    if (value === "admin-sellers") {
-      navigate("/sellers");
-    }
-
-    if (value === "admin-products") {
-      navigate("/admin/products");
-    }
-
-    if (value === "login") {
-      navigate("/auth");
-    }
+    const routes = {
+      profile: "/profile",
+      orders: "/orders",
+      addresses: "/addresses",
+      "seller-dashboard": "/seller/dashboard",
+      "seller-products": "/seller/products",
+      "create-product": "/products/create",
+      "seller-orders": "/seller/orders",
+      "admin-dashboard": "/admin/dashboard",
+      "admin-sellers": "/sellers",
+      "admin-products": "/admin/products",
+      login: "/auth",
+    };
 
     if (value === "logout") {
       handleLogout();
+    } else if (routes[value]) {
+      navigate(routes[value]);
     }
 
     e.target.value = "account";
   };
 
   const handleSell = () => {
-    if (!isAuthenticated) {
+    if (!isAuthenticated || !isApprovedSeller) {
       navigate("/auth");
       return;
     }
 
-    if (isApprovedSeller) {
-      navigate("/seller/dashboard");
-      return;
-    }
-
-    navigate("/auth");
+    navigate("/seller/dashboard");
   };
 
   return (
-    <header>
+    <header className={styles.header}>
       <nav className={styles.navbar}>
         <div
-          className={`${styles.logo} ${styles.hover}`}
+          className={styles.logo}
           onClick={() => navigate("/")}
         >
           <img
-            src="/images/amazon_logo.png"
-            alt="amazon_logo"
+            src="/images/nexora_logo.png"
+            alt="Nexora"
           />
         </div>
 
-        <div
-          className={`${styles.location} ${styles.hover}`}
-        >
-          <div className={styles.locationIcon}>
-            <FaLocationDot />
-          </div>
+        <div className={styles.location}>
+          <FaLocationDot className={styles.locationIcon} />
 
           <div className={styles.locationContent}>
-            <p>Deliver to</p>
+            <p>Delivering to</p>
             <h3>India</h3>
           </div>
         </div>
@@ -176,259 +123,147 @@ function Navbar() {
           <input
             type="text"
             value={search}
-            onChange={(e) =>
-              setSearch(e.target.value)
-            }
-            placeholder="Search products"
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Search for products, brands and more..."
           />
 
-          <button type="submit">
+          <button type="submit" aria-label="Search">
             <FaMagnifyingGlass />
           </button>
         </form>
 
-        <div
-          className={`${styles.acc} ${styles.hover}`}
-        >
+        <div className={styles.acc}>
           <p>
             {isAuthenticated
-              ? `Hello, ${user?.name || "User"}`
-              : "Hello, sign in"}
+              ? `Welcome, ${user?.name || "User"}`
+              : "Welcome to Nexora"}
           </p>
 
           <select
             className={styles.accSelect}
             defaultValue="account"
             onChange={handleAccountChange}
+            aria-label="Account menu"
           >
             <option value="account" disabled>
-              Account & Lists
+              Account & Profile
             </option>
 
             {isUser && (
               <>
-                <option value="profile">
-                  Your Account
-                </option>
-
-                <option value="orders">
-                  Your Orders
-                </option>
-
-                <option value="addresses">
-                  Your Addresses
-                </option>
-
-                <option value="logout">
-                  Sign Out
-                </option>
+                <option value="profile">Your Account</option>
+                <option value="orders">Your Orders</option>
+                <option value="addresses">Your Addresses</option>
+                <option value="logout">Sign Out</option>
               </>
             )}
 
             {isPendingSeller && (
               <>
-                <option value="profile">
-                  Your Account
-                </option>
-
-                <option value="orders">
-                  Your Orders
-                </option>
-
-                <option value="addresses">
-                  Your Addresses
-                </option>
-
-                <option value="logout">
-                  Sign Out
-                </option>
+                <option value="profile">Your Account</option>
+                <option value="orders">Your Orders</option>
+                <option value="addresses">Your Addresses</option>
+                <option value="logout">Sign Out</option>
               </>
             )}
 
             {isApprovedSeller && (
               <>
-                <option value="profile">
-                  Your Account
-                </option>
-
-                <option value="orders">
-                  Your Orders
-                </option>
-
-                <option value="addresses">
-                  Your Addresses
-                </option>
-
-                <option value="seller-dashboard">
-                  Seller Dashboard
-                </option>
-
-                <option value="seller-products">
-                  My Products
-                </option>
-
-                <option value="create-product">
-                  Create Product
-                </option>
-
-                <option value="seller-orders">
-                  Seller Orders
-                </option>
-
-                <option value="logout">
-                  Sign Out
-                </option>
+                <option value="profile">Your Account</option>
+                <option value="orders">Your Orders</option>
+                <option value="addresses">Your Addresses</option>
+                <option value="seller-dashboard">Seller Dashboard</option>
+                <option value="seller-products">My Products</option>
+                <option value="create-product">Create Product</option>
+                <option value="seller-orders">Seller Orders</option>
+                <option value="logout">Sign Out</option>
               </>
             )}
 
             {isAdmin && (
               <>
-                <option value="admin-dashboard">
-                  Admin Dashboard
-                </option>
-
-                <option value="admin-sellers">
-                  Manage Sellers
-                </option>
-
-                <option value="admin-products">
-                  Manage Products
-                </option>
-
-                <option value="logout">
-                  Sign Out
-                </option>
+                <option value="admin-dashboard">Admin Dashboard</option>
+                <option value="admin-sellers">Manage Sellers</option>
+                <option value="admin-products">Manage Products</option>
+                <option value="logout">Sign Out</option>
               </>
             )}
 
             {!isAuthenticated && (
-              <option value="login">
-                Sign In
-              </option>
+              <option value="login">Sign In</option>
             )}
           </select>
         </div>
 
         {canUseBuyerFeatures && (
           <div
-            className={`${styles.returns} ${styles.hover}`}
+            className={styles.quickLink}
             onClick={() => navigate("/orders")}
           >
-            <p>Your</p>
-            <h4>Orders</h4>
+            <span>Your</span>
+            <strong>Orders</strong>
           </div>
         )}
 
         {isApprovedSeller && (
           <div
-            className={`${styles.returns} ${styles.hover}`}
-            onClick={() =>
-              navigate("/seller/orders")
-            }
+            className={styles.quickLink}
+            onClick={() => navigate("/seller/orders")}
           >
-            <p>Seller</p>
-            <h4>Orders</h4>
+            <span>Manage</span>
+            <strong>Orders</strong>
           </div>
         )}
 
         {isAdmin && (
           <div
-            className={`${styles.returns} ${styles.hover}`}
-            onClick={() =>
-              navigate("/admin/dashboard")
-            }
+            className={styles.quickLink}
+            onClick={() => navigate("/admin/dashboard")}
           >
-            <p>Admin</p>
-            <h4>Dashboard</h4>
+            <span>Manage</span>
+            <strong>Dashboard</strong>
           </div>
         )}
 
         {canUseBuyerFeatures && (
           <div
-            className={`${styles.cart} ${styles.hover}`}
+            className={styles.cart}
             onClick={() => navigate("/cart")}
           >
-            <FaCartShopping />
-            <p>Cart</p>
+            <div className={styles.cartIcon}>
+              <FaCartShopping />
+            </div>
+            <span>Cart</span>
           </div>
         )}
       </nav>
 
       <div className={styles.navBottom}>
+
         <ul>
-          <li
-            className={styles.hover}
-            onClick={() => navigate("/")}
-          >
-            Home
-          </li>
+          <li onClick={() => navigate("/")}>Home</li>
+          <li onClick={() => navigate("/products")}>All Products</li>
 
-          <li
-            className={styles.hover}
-            onClick={() => navigate("/products")}
-          >
-            Products
-          </li>
-
-          {(!isAuthenticated ||
-            isUser ||
-            isPendingSeller) && (
-            <li
-              className={styles.hover}
-              onClick={handleSell}
-            >
-              Sell
-            </li>
+          {(!isAuthenticated || isUser || isPendingSeller) && (
+            <li onClick={handleSell}>Become a Seller</li>
           )}
 
           {canUseBuyerFeatures && (
             <>
-              <li
-                className={styles.hover}
-                onClick={() =>
-                  navigate("/orders")
-                }
-              >
-                Orders
-              </li>
-
-              <li
-                className={styles.hover}
-                onClick={() =>
-                  navigate("/addresses")
-                }
-              >
-                Addresses
-              </li>
+              <li onClick={() => navigate("/orders")}>My Orders</li>
+              <li onClick={() => navigate("/addresses")}>Addresses</li>
             </>
           )}
 
           {isApprovedSeller && (
             <>
-              <li
-                className={styles.hover}
-                onClick={() =>
-                  navigate("/seller/products")
-                }
-              >
+              <li onClick={() => navigate("/seller/products")}>
                 My Products
               </li>
-
-              <li
-                className={styles.hover}
-                onClick={() =>
-                  navigate("/products/create")
-                }
-              >
+              <li onClick={() => navigate("/products/create")}>
                 Add Product
               </li>
-
-              <li
-                className={styles.hover}
-                onClick={() =>
-                  navigate("/seller/orders")
-                }
-              >
+              <li onClick={() => navigate("/seller/orders")}>
                 Seller Orders
               </li>
             </>
@@ -436,21 +271,10 @@ function Navbar() {
 
           {isAdmin && (
             <>
-              <li
-                className={styles.hover}
-                onClick={() =>
-                  navigate("/sellers")
-                }
-              >
+              <li onClick={() => navigate("/sellers")}>
                 Manage Sellers
               </li>
-
-              <li
-                className={styles.hover}
-                onClick={() =>
-                  navigate("/admin/products")
-                }
-              >
+              <li onClick={() => navigate("/admin/products")}>
                 Manage Products
               </li>
             </>

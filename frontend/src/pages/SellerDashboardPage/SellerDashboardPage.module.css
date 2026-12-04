@@ -2,6 +2,7 @@
   max-width: 1400px;
   margin: 0 auto;
   padding: 40px 30px 70px;
+  color: #152e35;
 }
 
 .header {
@@ -17,19 +18,21 @@
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 1.5px;
-  color: #6b7280;
+  color: #168b91;
 }
 
 .header h1 {
   margin: 0;
   font-size: 34px;
-  color: #111827;
+  color: #152e35;
+  font-weight: 700;
 }
 
 .subtitle {
   margin: 8px 0 0;
-  color: #6b7280;
+  color: #718486;
   font-size: 15px;
+  line-height: 1.6;
 }
 
 .addButton,
@@ -47,12 +50,12 @@
   gap: 8px;
   padding: 12px 18px;
   border-radius: 8px;
-  background: #111827;
-  color: white;
+  background: #168b91;
+  color: #ffffff;
 }
 
 .addButton:hover {
-  background: #1f2937;
+  background: #126f75;
 }
 
 .statsGrid {
@@ -67,9 +70,10 @@
   align-items: center;
   gap: 16px;
   padding: 22px;
-  border: 1px solid #e5e7eb;
-  border-radius: 10px;
-  background: white;
+  border: 1px solid #dce9e7;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(21, 46, 53, 0.05);
 }
 
 .icon {
@@ -78,22 +82,22 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9px;
-  background: #f3f4f6;
-  color: #111827;
+  border-radius: 10px;
+  background: #e0f2ef;
+  color: #168b91;
   font-size: 21px;
   flex-shrink: 0;
 }
 
 .card p {
   margin: 0 0 5px;
-  color: #6b7280;
+  color: #718486;
   font-size: 13px;
 }
 
 .card h2 {
   margin: 0;
-  color: #111827;
+  color: #152e35;
   font-size: 24px;
 }
 
@@ -111,26 +115,27 @@
 
 .sectionHeader h2 {
   margin: 0;
-  color: #111827;
+  color: #152e35;
   font-size: 22px;
 }
 
 .sectionHeader p {
   margin: 5px 0 0;
-  color: #6b7280;
+  color: #718486;
   font-size: 14px;
 }
 
 .secondaryButton {
   padding: 10px 15px;
   border-radius: 7px;
-  background: white;
-  border: 1px solid #d1d5db;
-  color: #111827;
+  background: #ffffff;
+  border: 1px solid #d3e1df;
+  color: #168b91;
 }
 
 .secondaryButton:hover {
-  background: #f9fafb;
+  background: #f0f8f7;
+  border-color: #168b91;
 }
 
 .orderGrid {
@@ -144,9 +149,10 @@
   align-items: center;
   gap: 15px;
   padding: 22px;
-  border: 1px solid #e5e7eb;
-  border-radius: 10px;
-  background: white;
+  border: 1px solid #dce9e7;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(21, 46, 53, 0.04);
 }
 
 .orderIcon {
@@ -155,21 +161,22 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 8px;
-  background: #f3f4f6;
-  color: #111827;
+  border-radius: 9px;
+  background: #e0f2ef;
+  color: #168b91;
   font-size: 20px;
+  flex-shrink: 0;
 }
 
 .orderCard span {
   display: block;
   margin-bottom: 5px;
-  color: #6b7280;
+  color: #718486;
   font-size: 13px;
 }
 
 .orderCard strong {
-  color: #111827;
+  color: #152e35;
   font-size: 24px;
 }
 
@@ -185,21 +192,23 @@
   gap: 15px;
   padding: 20px;
   text-align: left;
-  border: 1px solid #e5e7eb;
-  border-radius: 10px;
-  background: white;
-  color: #111827;
+  border: 1px solid #dce9e7;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #152e35;
   cursor: pointer;
   transition: 0.2s ease;
 }
 
 .actionsGrid button:hover {
-  border-color: #9ca3af;
-  background: #f9fafb;
+  border-color: #70d6d1;
+  background: #f0f8f7;
+  transform: translateY(-2px);
 }
 
 .actionsGrid button > svg {
   font-size: 22px;
+  color: #168b91;
   flex-shrink: 0;
 }
 
@@ -211,10 +220,11 @@
 
 .actionsGrid strong {
   font-size: 15px;
+  color: #152e35;
 }
 
 .actionsGrid small {
-  color: #6b7280;
+  color: #718486;
   font-size: 12px;
 }
 
@@ -226,12 +236,12 @@
   justify-content: center;
   flex-direction: column;
   text-align: center;
-  color: #6b7280;
+  color: #718486;
 }
 
 .empty h2 {
   margin-bottom: 8px;
-  color: #111827;
+  color: #152e35;
 }
 
 .empty p {
@@ -241,8 +251,12 @@
 .empty button {
   padding: 10px 18px;
   border-radius: 7px;
-  background: #111827;
-  color: white;
+  background: #168b91;
+  color: #ffffff;
+}
+
+.empty button:hover {
+  background: #126f75;
 }
 
 @media (max-width: 1000px) {

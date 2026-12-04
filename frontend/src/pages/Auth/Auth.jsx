@@ -101,7 +101,7 @@ const Login = () => {
       setUser(userResponse.data.user);
 
       toast.success(
-        response.data.message || "Login successful.",
+        response.data.message || "Welcome back to Nexora!",
       );
 
       navigate("/");
@@ -203,7 +203,7 @@ const Login = () => {
 
       toast.success(
         registerResponse.data.message ||
-          "Account created successfully.",
+          "Welcome to Nexora! Your account has been created.",
       );
 
       navigate("/");
@@ -228,18 +228,12 @@ const Login = () => {
 
   return (
     <div className={styles.container}>
-      <img
-        src="https://tse1.mm.bing.net/th/id/OIP.70dZDgT8j4oJrAggbRdV6gHaCO?pid=Api&P=0&h=180"
-        alt="amazon"
-        className={styles.logo}
-      />
-
       <div className={styles.card}>
         {step === "email" && (
           <>
             <h1>Sign in</h1>
 
-            <label>Email or mobile phone number</label>
+            <label>Email address</label>
 
             <input
               type="email"
@@ -267,17 +261,17 @@ const Login = () => {
             </button>
 
             <p className={styles.terms}>
-              By continuing, you agree to Amazon's Conditions of Use and Privacy
-              Notice.
+              By continuing, you agree to Nexora's Terms of Service
+              and Privacy Policy.
             </p>
 
-            <a href="#">Need help?</a>
+            <a href="#">Need help signing in?</a>
 
             <hr />
 
-            <h4>Buying for work?</h4>
+            <h4>Shopping for your business?</h4>
 
-            <a href="#">Shop on Amazon Business</a>
+            <a href="#">Explore Nexora for Business</a>
           </>
         )}
 
@@ -323,8 +317,8 @@ const Login = () => {
             </a>
 
             <p className={styles.terms}>
-              By continuing, you agree to Amazon's Conditions of Use and Privacy
-              Notice.
+              By continuing, you agree to Nexora's Terms of Service
+              and Privacy Policy.
             </p>
           </>
         )}
@@ -426,8 +420,8 @@ const Login = () => {
             </button>
 
             <p className={styles.terms}>
-              By creating an account, you agree to Amazon's Conditions of Use
-              and Privacy Notice.
+              By creating an account, you agree to Nexora's Terms
+              of Service and Privacy Policy.
             </p>
           </>
         )}
@@ -435,13 +429,13 @@ const Login = () => {
 
       {step === "email" && (
         <div className={styles.newAccount}>
-          <span>New to Amazon?</span>
+          <span>New to Nexora?</span>
 
           <button
             className={styles.secondaryBtn}
             onClick={handleContinue}
           >
-            Create your Amazon account
+            Create your Nexora account
           </button>
         </div>
       )}

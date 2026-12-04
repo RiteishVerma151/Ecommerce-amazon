@@ -12,13 +12,13 @@
 }
 
 .topSection h1 {
-  color: #111827;
+  color: #152e35;
   font-size: 2rem;
   margin-bottom: 5px;
 }
 
 .topSection p {
-  color: #6b7280;
+  color: #718589;
 }
 
 .addButton {
@@ -26,25 +26,26 @@
   align-items: center;
   gap: 8px;
   border: none;
-  background: #ff9900;
+  background: #168b91;
   color: #fff;
   padding: 12px 18px;
   border-radius: 8px;
   font-weight: 600;
   cursor: pointer;
+  transition: background 0.2s ease;
 }
 
 .addButton:hover {
-  background: #e88a00;
+  background: #116d72;
 }
 
 .formCard {
   background: #fff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #dce9e7;
   border-radius: 12px;
   padding: 26px;
   margin-bottom: 28px;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 5px 18px rgba(21, 46, 53, 0.06);
 }
 
 .formHeader {
@@ -55,14 +56,14 @@
 }
 
 .formHeader h2 {
-  color: #111827;
+  color: #152e35;
 }
 
 .formHeader button {
   border: none;
   background: transparent;
   font-size: 1.7rem;
-  color: #6b7280;
+  color: #718589;
   cursor: pointer;
 }
 
@@ -81,19 +82,27 @@
 .field label {
   font-size: 0.9rem;
   font-weight: 600;
-  color: #374151;
+  color: #29464d;
 }
 
 .field input {
   padding: 12px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #cbdcd9;
   border-radius: 7px;
   outline: none;
   font-size: 0.95rem;
+  color: #152e35;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .field input:focus {
-  border-color: #ff9900;
+  border-color: #168b91;
+  box-shadow: 0 0 0 3px rgba(22, 139, 145, 0.12);
+}
+
+.field input::placeholder {
+  color: #9aabad;
 }
 
 .fullField {
@@ -108,7 +117,7 @@
   display: block;
   font-size: 0.9rem;
   font-weight: 600;
-  color: #374151;
+  color: #29464d;
   margin-bottom: 10px;
 }
 
@@ -121,12 +130,16 @@
   display: flex;
   align-items: center;
   gap: 7px;
-  color: #374151;
+  color: #40575c;
   cursor: pointer;
 }
 
+.typeOptions input {
+  accent-color: #168b91;
+}
+
 .typeOptions svg {
-  color: #ff9900;
+  color: #168b91;
 }
 
 .defaultAddress {
@@ -134,24 +147,29 @@
   align-items: center;
   gap: 8px;
   margin-top: 20px;
-  color: #374151;
+  color: #40575c;
   font-size: 0.9rem;
   cursor: pointer;
+}
+
+.defaultAddress input {
+  accent-color: #168b91;
 }
 
 .saveButton {
   margin-top: 22px;
   border: none;
-  background: #ff9900;
+  background: #168b91;
   color: #fff;
   padding: 12px 22px;
   border-radius: 8px;
   font-weight: 600;
   cursor: pointer;
+  transition: background 0.2s ease;
 }
 
 .saveButton:hover {
-  background: #e88a00;
+  background: #116d72;
 }
 
 .saveButton:disabled {
@@ -167,15 +185,15 @@
 
 .addressCard {
   background: #fff;
-  border: 1px solid #ddd;
+  border: 1px solid #dce9e7;
   border-radius: 10px;
   padding: 22px;
-  transition: 0.2s;
+  transition: 0.2s ease;
 }
 
 .addressCard:hover {
-  border-color: #ff9900;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  border-color: #168b91;
+  box-shadow: 0 4px 14px rgba(21, 46, 53, 0.07);
 }
 
 .addressHeader {
@@ -183,26 +201,27 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 18px;
+  gap: 10px;
 }
 
 .type {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #374151;
+  color: #29464d;
   font-weight: 600;
 }
 
 .type svg {
-  color: #ff9900;
+  color: #168b91;
 }
 
 .defaultBadge {
   display: flex;
   align-items: center;
   gap: 5px;
-  background: #ecfdf5;
-  color: #047857;
+  background: #e0f2ef;
+  color: #116d72;
   padding: 5px 9px;
   border-radius: 5px;
   font-size: 0.75rem;
@@ -210,19 +229,19 @@
 }
 
 .addressCard h3 {
-  color: #111827;
+  color: #152e35;
   margin-bottom: 10px;
 }
 
 .addressLine {
-  color: #4b5563;
+  color: #607579;
   line-height: 1.5;
   font-size: 0.92rem;
 }
 
 .mobile {
   margin-top: 15px;
-  color: #374151;
+  color: #40575c;
   font-size: 0.9rem;
 }
 
@@ -230,48 +249,54 @@
   text-align: center;
   padding: 70px 20px;
   background: #fff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #dce9e7;
   border-radius: 12px;
 }
 
 .empty > svg {
-  color: #ff9900;
+  color: #168b91;
   font-size: 3rem;
   margin-bottom: 15px;
 }
 
 .empty h2 {
-  color: #111827;
+  color: #152e35;
   margin-bottom: 8px;
 }
 
 .empty p {
-  color: #6b7280;
+  color: #718589;
   margin-bottom: 20px;
 }
 
 .empty button {
   border: none;
-  background: #ff9900;
+  background: #168b91;
   color: #fff;
   padding: 11px 18px;
   border-radius: 7px;
   cursor: pointer;
   font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.empty button:hover {
+  background: #116d72;
 }
 
 .loading {
   text-align: center;
   padding: 60px;
-  color: #6b7280;
+  color: #718589;
 }
 
 .error {
   padding: 12px 15px;
   margin-bottom: 20px;
   border-radius: 7px;
-  background: #fef2f2;
-  color: #b91c1c;
+  background: #fff1f0;
+  color: #b42318;
+  border: 1px solid #f5d0cc;
 }
 
 .backButton {
@@ -279,12 +304,13 @@
   margin: 28px auto 0;
   border: none;
   background: transparent;
-  color: #2162a1;
+  color: #168b91;
   cursor: pointer;
   font-size: 0.9rem;
 }
 
 .backButton:hover {
+  color: #116d72;
   text-decoration: underline;
 }
 
@@ -328,21 +354,22 @@
   justify-content: flex-end;
   margin-top: 18px;
   padding-top: 14px;
-  border-top: 1px solid #eee;
+  border-top: 1px solid #e0ecea;
 }
 
 .deleteButton {
-  border: 1px solid #d5d9d9;
+  border: 1px solid #dce9e7;
   background: #fff;
-  color: #b12704;
+  color: #b42318;
   padding: 8px 16px;
   border-radius: 7px;
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
+  transition: 0.2s ease;
 }
 
 .deleteButton:hover {
-  background: #fff5f3;
-  border-color: #b12704;
+  background: #fff1f0;
+  border-color: #b42318;
 }

@@ -15,7 +15,10 @@ app.use(cookieParser());
 
 app.use(
   cors({
-    origin: "https://ecommerce-amazon-umber.vercel.app",
+    origin: [
+      "http://localhost:5173",
+      "https://ecommerce-amazon-umber.vercel.app",
+    ],
     credentials: true,
   }),
 );
@@ -49,6 +52,4 @@ mongoose
 
 const PORT = process.env.PORT || 8000;
 
-app.listen(PORT, () =>
-  console.log(`server is running on port ${PORT}.`),
-);
+app.listen(PORT, () => console.log(`server is running on port ${PORT}.`));

@@ -1,8 +1,9 @@
 .container {
   min-height: 100vh;
   padding: 30px;
-  background: #f3f4f6;
+  background: #f0f8f7;
 }
+
 .header {
   display: flex;
   justify-content: space-between;
@@ -14,12 +15,12 @@
 
 .header h1 {
   font-size: 34px;
-  color: #232f3e;
+  color: #152e35;
   margin-bottom: 6px;
 }
 
 .header p {
-  color: #666;
+  color: #668087;
 }
 
 .headerBtns {
@@ -27,6 +28,7 @@
   gap: 12px;
   flex-wrap: wrap;
 }
+
 .approve,
 .suspend,
 .delete,
@@ -41,54 +43,57 @@
 }
 
 .approve {
-  background: #2e7d32;
+  background: #168b91;
   color: white;
 }
 
 .approve:hover {
-  background: #256628;
+  background: #126f75;
 }
 
 .suspend {
-  background: #ff9900;
-  color: white;
+  background: #d69b38;
+  color: #152e35;
   width: 200px;
 }
 
 .suspend:hover {
-  background: #e28700;
+  background: #bd8428;
 }
 
 .delete {
-  background: #d32f2f;
+  background: #c0392b;
   color: white;
 }
 
 .delete:hover {
-  background: #b71c1c;
+  background: #a52e23;
 }
 
 .viewAll {
-  background: #232f3e;
+  background: #152e35;
   color: white;
 }
 
 .viewAll:hover {
-  background: #16202c;
+  background: #1b3943;
 }
+
 .card,
 .profileCard {
   background: white;
+  border: 1px solid #dce9e7;
   border-radius: 14px;
   padding: 24px;
   margin-bottom: 25px;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 5px 18px rgba(21, 46, 53, 0.06);
 }
 
 .card h2 {
-  color: #232f3e;
+  color: #152e35;
   margin-bottom: 20px;
 }
+
 .profileCard {
   display: flex;
   gap: 30px;
@@ -101,7 +106,7 @@
   height: 150px;
   border-radius: 50%;
   object-fit: cover;
-  border: 5px solid #ff9900;
+  border: 5px solid #70d6d1;
 }
 
 .profileInfo {
@@ -109,7 +114,7 @@
 }
 
 .profileInfo h2 {
-  color: #232f3e;
+  color: #152e35;
   font-size: 30px;
 }
 
@@ -117,7 +122,7 @@
   display: inline-block;
   margin: 12px 0 22px;
   padding: 7px 16px;
-  background: #2e7d32;
+  background: #168b91;
   color: white;
   border-radius: 20px;
   font-size: 13px;
@@ -132,13 +137,13 @@
 
 .infoGrid label {
   display: block;
-  color: gray;
+  color: #668087;
   margin-bottom: 6px;
   font-size: 13px;
 }
 
 .infoGrid p {
-  color: #232f3e;
+  color: #152e35;
   font-weight: 600;
 }
 
@@ -151,21 +156,23 @@
 
 .statCard {
   background: white;
+  border: 1px solid #dce9e7;
   border-radius: 12px;
   padding: 24px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 15px rgba(21, 46, 53, 0.06);
 }
 
 .statCard h2 {
-  color: #232f3e;
+  color: #168b91;
   font-size: 32px;
 }
 
 .statCard span {
-  color: gray;
+  color: #668087;
   display: block;
   margin-top: 10px;
 }
+
 .storeGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -176,14 +183,14 @@
 .storeGrid label,
 .description label {
   display: block;
-  color: gray;
+  color: #668087;
   margin-bottom: 6px;
   font-size: 13px;
 }
 
 .storeGrid p,
 .description p {
-  color: #232f3e;
+  color: #152e35;
   font-weight: 500;
 }
 
@@ -212,7 +219,7 @@ table {
 }
 
 thead {
-  background: #232f3e;
+  background: #152e35;
   color: white;
 }
 
@@ -223,11 +230,11 @@ td {
 }
 
 tbody tr {
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #e1ecea;
 }
 
 tbody tr:hover {
-  background: #fafafa;
+  background: #f0f8f7;
 }
 
 .product {
@@ -241,11 +248,12 @@ tbody tr:hover {
   height: 65px;
   border-radius: 10px;
   object-fit: cover;
+  background: #f0f8f7;
 }
 
 .product span {
   font-weight: 600;
-  color: #232f3e;
+  color: #152e35;
 }
 
 .inStock,
@@ -259,11 +267,11 @@ tbody tr:hover {
 }
 
 .inStock {
-  background: #2e7d32;
+  background: #168b91;
 }
 
 .outStock {
-  background: #d32f2f;
+  background: #c0392b;
 }
 
 .revenueGrid {
@@ -274,8 +282,8 @@ tbody tr:hover {
 
 .revenueCard {
   background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-left: 5px solid #ff9900;
+  border: 1px solid #dce9e7;
+  border-left: 5px solid #168b91;
   border-radius: 12px;
   padding: 22px;
   transition: all 0.3s ease;
@@ -283,19 +291,19 @@ tbody tr:hover {
 
 .revenueCard:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 18px #00000014;
+  box-shadow: 0 8px 18px rgba(21, 46, 53, 0.09);
 }
 
 .revenueCard h3 {
   font-size: 15px;
-  color: #666;
+  color: #668087;
   margin-bottom: 10px;
 }
 
 .revenueCard p {
   font-size: 28px;
   font-weight: 700;
-  color: #232f3e;
+  color: #152e35;
 }
 
 .delivered,
@@ -310,15 +318,16 @@ tbody tr:hover {
 }
 
 .delivered {
-  background: #2e7d32;
+  background: #168b91;
 }
 
 .processing {
-  background: #ff9900;
+  background: #d69b38;
+  color: #152e35;
 }
 
 .cancelled {
-  background: #d32f2f;
+  background: #c0392b;
 }
 
 .actionGrid {
@@ -327,7 +336,7 @@ tbody tr:hover {
 }
 
 .reset {
-  background: #1976d2;
+  background: #168b91;
   color: white;
   border: none;
   padding: 12px;
@@ -339,7 +348,7 @@ tbody tr:hover {
 }
 
 .reset:hover {
-  background: #125aa3;
+  background: #126f75;
 }
 
 .tableWrapper::-webkit-scrollbar {
@@ -347,12 +356,12 @@ tbody tr:hover {
 }
 
 .tableWrapper::-webkit-scrollbar-thumb {
-  background: #c9c9c9;
+  background: #9bbdb9;
   border-radius: 20px;
 }
 
 .tableWrapper::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #e0f2ef;
 }
 
 @media (max-width: 992px) {

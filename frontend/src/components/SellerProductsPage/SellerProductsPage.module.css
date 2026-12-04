@@ -15,11 +15,12 @@
 .header h1 {
   margin: 0;
   font-size: 32px;
+  color: #152e35;
 }
 
 .header p {
   margin: 8px 0 0;
-  color: #666;
+  color: #668087;
 }
 
 .addButton,
@@ -27,56 +28,51 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-
   text-decoration: none;
-
-  background: #ff9900;
-  color: #111;
-
+  background: #168b91;
+  color: #fff;
   padding: 12px 18px;
-
   border-radius: 8px;
-
   font-weight: 600;
+  transition: background 0.2s;
 }
 
 .addButton:hover,
 .emptyButton:hover {
-  background: #e88a00;
+  background: #126f75;
 }
 
 .productsGrid {
   display: grid;
-  grid-template-columns: repeat(
-    auto-fill,
-    minmax(280px, 1fr)
-  );
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 24px;
 }
 
 .card {
   overflow: hidden;
-
-  border: 1px solid #ddd;
+  border: 1px solid #dce9e7;
   border-radius: 10px;
-
   background: #fff;
+  box-shadow: 0 4px 14px rgba(21, 46, 53, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(21, 46, 53, 0.09);
 }
 
 .imageWrapper {
   height: 240px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
-  background: #f7f7f7;
+  background: #f0f8f7;
 }
 
 .image {
   width: 100%;
   height: 100%;
-
   object-fit: contain;
 }
 
@@ -86,93 +82,80 @@
 
 .category {
   font-size: 13px;
-  color: #666;
-
+  color: #168b91;
   text-transform: uppercase;
+  font-weight: 600;
 }
 
 .content h2 {
   margin: 8px 0;
-
   font-size: 19px;
+  color: #152e35;
 }
 
 .description {
-  color: #555;
-
+  color: #668087;
   font-size: 14px;
   line-height: 1.5;
-
   display: -webkit-box;
   -webkit-box-orient: vertical;
-
   overflow: hidden;
 }
 
 .details {
   display: grid;
-
   grid-template-columns: repeat(3, 1fr);
-
   gap: 10px;
-
   margin-top: 20px;
 }
 
 .details div {
   display: flex;
   flex-direction: column;
-
   gap: 4px;
 }
 
 .details span {
   font-size: 12px;
-  color: #777;
+  color: #668087;
 }
 
 .details strong {
   font-size: 15px;
+  color: #152e35;
 }
 
 .stockButton {
   margin-top: 6px;
-
   padding: 5px 8px;
-
-  border: 1px solid #ddd;
+  border: 1px solid #b8d8d4;
   border-radius: 5px;
-
-  background: #fff;
-  color: #333;
-
+  background: #f0f8f7;
+  color: #168b91;
   font-size: 11px;
   font-weight: 600;
-
   cursor: pointer;
+  transition: 0.2s;
 }
 
 .stockButton:hover {
-  background: #f5f5f5;
+  background: #e0f2ef;
+  border-color: #168b91;
 }
 
 .footer {
   margin-top: 18px;
   padding-top: 14px;
-
-  border-top: 1px solid #eee;
-
+  border-top: 1px solid #e1ecea;
   display: flex;
   align-items: center;
   justify-content: space-between;
-
   gap: 15px;
 }
 
 .actions {
   display: flex;
   align-items: center;
-
   gap: 8px;
 }
 
@@ -181,30 +164,26 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   gap: 6px;
-
   padding: 7px 11px;
-
-  border: 1px solid #ddd;
+  border: 1px solid #dce9e7;
   border-radius: 6px;
-
   background: #fff;
-  color: #222;
-
+  color: #152e35;
   font-size: 12px;
   font-weight: 600;
-
   cursor: pointer;
+  transition: 0.2s;
 }
 
 .editButton:hover {
-  background: #f5f5f5;
+  background: #e0f2ef;
+  border-color: #168b91;
+  color: #168b91;
 }
 
 .deleteButton {
-  color: #b91c1c;
-
+  color: #c0392b;
   border-color: #f0caca;
 }
 
@@ -214,29 +193,25 @@
 
 .deleteButton:disabled {
   opacity: 0.6;
-
   cursor: not-allowed;
 }
 
 .status {
   display: inline-block;
-
   padding: 6px 10px;
-
   border-radius: 20px;
-
   font-size: 12px;
   font-weight: 600;
 }
 
 .approved {
-  background: #dcfce7;
-  color: #166534;
+  background: #d9f2e5;
+  color: #187348;
 }
 
 .pending {
-  background: #fef3c7;
-  color: #92400e;
+  background: #fff1d6;
+  color: #946313;
 }
 
 .rejected {
@@ -246,159 +221,133 @@
 
 .empty {
   min-height: 400px;
-
   display: flex;
   flex-direction: column;
-
   align-items: center;
   justify-content: center;
-
   text-align: center;
-
-  border: 1px dashed #ccc;
+  border: 1px dashed #b8ccca;
   border-radius: 12px;
-
   padding: 40px;
+  background: #fff;
 }
 
 .empty h2 {
   margin: 18px 0 8px;
+  color: #152e35;
 }
 
 .empty p {
   max-width: 500px;
-
-  color: #666;
-
+  color: #668087;
   margin-bottom: 25px;
 }
 
 .loading {
   min-height: 500px;
-
   display: grid;
   place-items: center;
-
   font-size: 18px;
+  color: #527078;
 }
 
 .modalOverlay {
   position: fixed;
   inset: 0;
-
   display: grid;
   place-items: center;
-
   padding: 20px;
-
-  background: rgba(0, 0, 0, 0.4);
-
+  background: rgba(10, 32, 38, 0.55);
+  backdrop-filter: blur(3px);
   z-index: 1000;
 }
 
 .modal {
   width: min(420px, 100%);
-
   padding: 25px;
-
   background: #fff;
-
+  border: 1px solid #dce9e7;
   border-radius: 10px;
-
-  box-shadow:
-    0 10px 30px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 10px 30px rgba(21, 46, 53, 0.2);
 }
 
 .modal h2 {
   margin: 0 0 8px;
-
   font-size: 22px;
+  color: #152e35;
 }
 
 .modal p {
   margin: 0 0 20px;
-
-  color: #666;
-
+  color: #668087;
   line-height: 1.5;
 }
 
 .modal label {
   display: block;
-
   margin-bottom: 7px;
-
   font-size: 14px;
   font-weight: 600;
-
-  color: #333;
+  color: #1b3943;
 }
 
 .modal input {
   width: 100%;
   box-sizing: border-box;
-
   padding: 11px 12px;
-
-  border: 1px solid #ccc;
+  border: 1px solid #b8ccca;
   border-radius: 6px;
-
   font-size: 14px;
-
+  color: #152e35;
   outline: none;
 }
 
 .modal input:focus {
-  border-color: #ff9900;
+  border-color: #168b91;
+  box-shadow: 0 0 0 3px rgba(22, 139, 145, 0.12);
 }
 
 .modalActions {
   display: flex;
   justify-content: flex-end;
-
   gap: 10px;
-
   margin-top: 20px;
 }
 
 .cancelButton,
 .saveButton {
   padding: 10px 16px;
-
   border-radius: 6px;
-
   font-size: 14px;
   font-weight: 600;
-
   cursor: pointer;
+  transition: 0.2s;
 }
 
 .cancelButton {
   background: #fff;
-  color: #333;
-
-  border: 1px solid #ccc;
+  color: #152e35;
+  border: 1px solid #b8ccca;
 }
 
 .cancelButton:hover {
-  background: #f5f5f5;
+  background: #f0f8f7;
 }
 
 .saveButton {
-  background: #ff9900;
-  color: #111;
-
-  border: 1px solid #ff9900;
+  background: #168b91;
+  color: #fff;
+  border: 1px solid #168b91;
 }
 
 .saveButton:hover {
-  background: #e88a00;
+  background: #126f75;
+  border-color: #126f75;
 }
 
 .cancelButton:disabled,
 .saveButton:disabled {
   opacity: 0.6;
-
   cursor: not-allowed;
 }
 

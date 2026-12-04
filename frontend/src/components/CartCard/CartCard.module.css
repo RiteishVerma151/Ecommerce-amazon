@@ -2,13 +2,18 @@
   display: flex;
   gap: 20px;
   padding: 24px 0;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid #e0ecea;
 }
 
 .imageWrapper {
   width: 180px;
   height: 180px;
   flex-shrink: 0;
+  background: #f7fbfa;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .imageWrapper img {
@@ -19,6 +24,7 @@
 
 .content {
   flex: 1;
+  min-width: 0;
 }
 
 .content h3 {
@@ -26,17 +32,20 @@
   font-weight: 500;
   margin-bottom: 10px;
   line-height: 1.4;
+  color: #152e35;
 }
 
 .stock {
-  color: green;
+  color: #168b91;
   margin-bottom: 12px;
+  font-weight: 600;
 }
 
 .price {
   font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 18px;
+  color: #152e35;
 }
 
 .actions {
@@ -46,8 +55,9 @@
 }
 
 .actions button {
-  border: 1px solid #ddd;
-  background: white;
+  border: 1px solid #cbdcd9;
+  background: #f0f8f7;
+  color: #152e35;
   width: 35px;
   height: 35px;
   cursor: pointer;
@@ -55,6 +65,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: 0.2s ease;
+}
+
+.actions button:hover:not(:disabled) {
+  background: #e0f2ef;
+  border-color: #168b91;
+  color: #168b91;
 }
 
 .actions button:disabled {
@@ -65,14 +82,18 @@
 .actions span {
   font-size: 1rem;
   font-weight: 600;
+  color: #152e35;
 }
 
 .deleteBtn {
   margin-left: 10px;
+  color: #b42318;
 }
 
 .deleteBtn:hover {
-  color: red;
+  color: #b42318 !important;
+  background: #fff1f0 !important;
+  border-color: #b42318 !important;
 }
 
 @media (max-width: 768px) {

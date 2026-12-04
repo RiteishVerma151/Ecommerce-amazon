@@ -6,6 +6,8 @@
   display: flex;
   align-items: flex-start;
   gap: 50px;
+  box-sizing: border-box;
+  background: #fff;
 }
 
 .leftSide {
@@ -27,10 +29,17 @@
   width: 70px;
   height: 70px;
   object-fit: contain;
-  border: 1px solid #ddd;
+  border: 1px solid #dce9e7;
   cursor: pointer;
   padding: 5px;
-  border-radius: 5px;
+  border-radius: 6px;
+  background: #f7fbfa;
+  transition: 0.2s ease;
+}
+
+.thumbnailContainer img:hover {
+  border-color: #168b91;
+  background: #e0f2ef;
 }
 
 .imageContainer {
@@ -38,11 +47,15 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  background: #f7fbfa;
+  border-radius: 12px;
+  padding: 20px;
+  min-width: 0;
 }
 
 .imageContainer img {
   width: 100%;
-  min-width: 410px;
+  min-width: 0;
   max-width: 600px;
   max-height: 600px;
   object-fit: contain;
@@ -53,25 +66,29 @@
   display: flex;
   flex-direction: column;
   gap: 18px;
+  color: #152e35;
 }
 
 .category {
-  color: #666;
+  color: #168b91;
   font-size: 14px;
   text-transform: uppercase;
   font-weight: 600;
+  letter-spacing: 0.5px;
 }
 
 .rightSide h1 {
   font-size: 32px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.4;
   margin: 0;
+  color: #152e35;
 }
 
 .price {
   font-size: 38px;
-  color: #b12704;
+  font-weight: 700;
+  color: #168b91;
   margin: 0;
 }
 
@@ -84,24 +101,28 @@
 .info p {
   margin: 0;
   font-size: 16px;
+  color: #40575c;
 }
 
 .description {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #e0ecea;
 }
 
 .description h3 {
   margin: 0;
   font-size: 20px;
+  color: #152e35;
 }
 
 .description p {
   margin: 0;
   font-size: 16px;
   line-height: 1.6;
-  color: #333;
+  color: #607579;
 }
 
 .BtnDiv {
@@ -114,18 +135,22 @@
   width: 250px;
   height: 48px;
   border: none;
-  border-radius: 25px;
-  background-color: #ffd814;
+  border-radius: 8px;
+  background-color: #168b91;
+  color: #fff;
   cursor: pointer;
   font-size: 17px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
 }
 
 .rightSide button:hover {
-  background-color: #f7ca00;
+  background-color: #116d72;
 }
 
 .rightSide button:disabled {
-  background-color: #ddd;
+  background-color: #cbdcd9;
+  color: #718589;
   cursor: not-allowed;
 }
 
@@ -135,12 +160,14 @@
   display: grid;
   place-items: center;
   font-size: 20px;
+  color: #152e35;
 }
 
 @media (max-width: 1023px) {
   .productSection {
     flex-direction: column;
     gap: 30px;
+    padding: 24px;
   }
 
   .leftSide,
@@ -155,7 +182,7 @@
   }
 
   .imageContainer img {
-    min-width: 300px;
+    min-width: 0;
     max-width: 80%;
   }
 
@@ -185,5 +212,60 @@
 
   .rightSide button {
     width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .productSection {
+    padding: 15px;
+    gap: 22px;
+  }
+
+  .imageContainer {
+    padding: 12px;
+    min-height: 250px;
+  }
+
+  .imageContainer img {
+    max-height: 320px;
+    max-width: 100%;
+  }
+
+  .thumbnailContainer {
+    gap: 8px;
+  }
+
+  .thumbnailContainer img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .rightSide {
+    gap: 14px;
+  }
+
+  .rightSide h1 {
+    font-size: 22px;
+  }
+
+  .price {
+    font-size: 28px;
+  }
+
+  .description h3 {
+    font-size: 18px;
+  }
+
+  .description p {
+    font-size: 14px;
+  }
+
+  .info p {
+    font-size: 14px;
+  }
+
+  .rightSide button {
+    height: 44px;
+    font-size: 15px;
   }
 }

@@ -1,7 +1,8 @@
 .container {
   padding: 30px;
-  background: #f3f4f6;
+  background: #f0f8f7;
   min-height: 100vh;
+  box-sizing: border-box;
 }
 
 .header {
@@ -15,26 +16,31 @@
 
 .header h1 {
   font-size: 34px;
-  color: #232f3e;
+  color: #152e35;
   margin-bottom: 6px;
 }
 
 .header p {
-  color: gray;
+  color: #668087;
 }
 
 .search {
   width: 320px;
   max-width: 100%;
+  box-sizing: border-box;
   padding: 13px 18px;
   border-radius: 10px;
-  border: 1px solid #ddd;
+  border: 1px solid #dce9e7;
+  background: #fff;
+  color: #152e35;
   font-size: 15px;
   outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .search:focus {
-  border-color: #ff9900;
+  border-color: #168b91;
+  box-shadow: 0 0 0 3px rgba(22, 139, 145, 0.12);
 }
 
 .stats {
@@ -45,28 +51,38 @@
 }
 
 .card {
-  background: white;
+  background: #fff;
+  border: 1px solid #dce9e7;
   border-radius: 14px;
   padding: 22px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 14px rgba(21, 46, 53, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(21, 46, 53, 0.09);
 }
 
 .card h2 {
-  color: #232f3e;
+  color: #168b91;
   font-size: 34px;
+  font-weight: 700;
 }
 
 .card span {
-  color: gray;
+  color: #668087;
   margin-top: 8px;
   display: block;
+  font-size: 14px;
 }
 
 .tableContainer {
   overflow-x: auto;
-  background: white;
+  background: #fff;
+  border: 1px solid #dce9e7;
   border-radius: 14px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 14px rgba(21, 46, 53, 0.06);
 }
 
 table {
@@ -76,8 +92,8 @@ table {
 }
 
 thead {
-  background: #232f3e;
-  color: white;
+  background: #152e35;
+  color: #fff;
 }
 
 th,
@@ -86,12 +102,28 @@ td {
   text-align: left;
 }
 
+th {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+td {
+  color: #1b3943;
+  font-size: 14px;
+}
+
 tbody tr {
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #e5efed;
+  transition: background 0.2s;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
 }
 
 tbody tr:hover {
-  background: #fafafa;
+  background: #f0f8f7;
 }
 
 .user {
@@ -103,42 +135,43 @@ tbody tr:hover {
 .avatar {
   width: 50px;
   height: 50px;
+  flex-shrink: 0;
   border-radius: 50%;
-  background: #ff9900;
-  color: white;
-
+  background: #168b91;
+  color: #fff;
   display: flex;
   justify-content: center;
   align-items: center;
-
   font-size: 20px;
   font-weight: 600;
 }
 
 .user h4 {
   margin-bottom: 5px;
-  color: #232f3e;
+  color: #152e35;
 }
 
 .user p {
-  color: gray;
+  color: #668087;
   font-size: 14px;
 }
 
 .badge {
+  display: inline-block;
   padding: 7px 14px;
   border-radius: 30px;
-  color: white;
-  font-size: 13px;
+  color: #fff;
+  font-size: 12px;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .active {
-  background: #2e7d32;
+  background: #168b91;
 }
 
 .pending {
-  background: #ff9800;
+  background: #d49a35;
 }
 
 .approve {
@@ -146,18 +179,19 @@ tbody tr:hover {
   cursor: pointer;
   padding: 9px 18px;
   border-radius: 8px;
-
-  background: #2e7d32;
-  color: white;
-
+  background: #168b91;
+  color: #fff;
   font-size: 14px;
   font-weight: 600;
-
-  transition: 0.3s;
+  transition: background 0.2s, transform 0.2s;
 }
 
 .approve:hover {
-  background: #1b5e20;
+  background: #126f75;
+}
+
+.approve:active {
+  transform: scale(0.97);
 }
 
 .approve:disabled {
@@ -166,19 +200,24 @@ tbody tr:hover {
 }
 
 .approvedText {
-  color: #2e7d32;
+  color: #168b91;
   font-weight: 600;
+  font-size: 14px;
 }
 
 .message {
   text-align: center;
   padding: 40px;
-  color: gray;
+  color: #668087;
 }
 
 @media (max-width: 768px) {
   .container {
-    padding: 15px;
+    padding: 20px 15px;
+  }
+
+  .header {
+    margin-bottom: 22px;
   }
 
   .header h1 {
@@ -187,9 +226,37 @@ tbody tr:hover {
 
   .stats {
     grid-template-columns: 1fr;
+    gap: 15px;
   }
 
   .search {
     width: 100%;
+  }
+
+  .card {
+    padding: 19px;
+  }
+
+  .tableContainer {
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 16px 12px;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .card h2 {
+    font-size: 29px;
+  }
+
+  th,
+  td {
+    padding: 14px;
   }
 }

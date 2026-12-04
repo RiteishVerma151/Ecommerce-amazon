@@ -3,6 +3,7 @@
   display: flex;
   gap: 30px;
   align-items: flex-start;
+  color: #152e35;
 }
 
 .left {
@@ -15,27 +16,38 @@
 
 .right {
   width: 400px;
-  background-color: #fff;
-  padding: 20px;
-  border-radius: 8px;
+  background-color: #ffffff;
+  padding: 22px;
+  border: 1px solid #dce9e7;
+  border-radius: 12px;
   position: sticky;
   top: 20px;
+  box-shadow: 0 5px 18px rgba(21, 46, 53, 0.06);
+  box-sizing: border-box;
 }
 
 .submitBtn {
   width: 100%;
-  border-radius: 30px;
-  min-height: 44px;
-  font-size: 1.05rem;
-  background-color: #ffce12;
+  border-radius: 8px;
+  min-height: 46px;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #168b91;
+  color: #ffffff;
   outline: none;
-  border: 2px solid #ffce12;
+  border: 1px solid #168b91;
   cursor: pointer;
   margin-bottom: 20px;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .submitBtn:hover {
-  background-color: #f7ca00;
+  background-color: #126f75;
+  border-color: #126f75;
+}
+
+.submitBtn:active {
+  transform: scale(0.99);
 }
 
 .submitBtn:disabled {
@@ -46,13 +58,15 @@
 hr {
   border: none;
   height: 1px;
-  background-color: #d0d0d0;
+  background-color: #dce9e7;
 }
 
 .addressCnt {
-  background-color: #fff;
-  padding: 20px;
-  border-radius: 8px;
+  background-color: #ffffff;
+  padding: 22px;
+  border: 1px solid #dce9e7;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(21, 46, 53, 0.04);
 }
 
 .addressHeader {
@@ -64,18 +78,21 @@ hr {
 
 .addressHeader h2 {
   margin: 0;
+  color: #152e35;
+  font-size: 1.2rem;
 }
 
 .changeBtn {
   border: none;
   background: transparent;
-  color: #0065c3;
+  color: #168b91;
   cursor: pointer;
-  font-size: 15px;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .changeBtn:hover {
-  color: #00396d;
+  color: #126f75;
   text-decoration: underline;
 }
 
@@ -89,70 +106,93 @@ hr {
   display: flex;
   gap: 14px;
   padding: 16px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  border: 1px solid #dce9e7;
+  border-radius: 9px;
   cursor: pointer;
+  background-color: #ffffff;
+  transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .addressOption:hover {
-  border-color: #999;
+  border-color: #70d6d1;
+  background-color: #f8fcfb;
 }
 
 .selectedAddress {
-  border: 2px solid #007185;
-  background-color: #f7ffff;
+  border: 2px solid #168b91;
+  background-color: #f0f8f7;
 }
 
 .addressOption input {
   margin-top: 5px;
+  accent-color: #168b91;
 }
 
 .addressOption strong {
   font-size: 16px;
+  color: #152e35;
 }
 
 .addressOption p {
   margin: 5px 0;
-  color: #444;
+  color: #647a7c;
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .addressOption span {
   display: inline-block;
   margin-top: 5px;
-  padding: 3px 8px;
-  background-color: #eee;
-  border-radius: 4px;
+  padding: 4px 9px;
+  background-color: #e0f2ef;
+  color: #168b91;
+  border-radius: 5px;
   font-size: 12px;
+  font-weight: 600;
 }
 
 .noAddress {
-  padding: 20px;
-  border: 1px dashed #aaa;
+  padding: 22px;
+  border: 1px dashed #a9c6c3;
+  border-radius: 9px;
   text-align: center;
+  color: #647a7c;
+  background-color: #f8fcfb;
 }
 
 .noAddress button,
 .continueBtn {
-  background-color: #ffce12;
+  background-color: #168b91;
+  color: #ffffff;
   border: none;
-  padding: 10px 20px;
-  border-radius: 20px;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-weight: 600;
   cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.noAddress button:hover,
+.continueBtn:hover {
+  background-color: #126f75;
 }
 
 .PaymentOptionCnt {
   width: 100%;
-  background-color: #fff;
-  padding: 20px;
-  border-radius: 8px;
+  background-color: #ffffff;
+  padding: 22px;
+  border: 1px solid #dce9e7;
+  border-radius: 12px;
   box-sizing: border-box;
+  box-shadow: 0 4px 15px rgba(21, 46, 53, 0.04);
 }
 
 .paymentMethodForm {
   margin-top: 20px;
-  border: 1px solid #ddd;
-  border-radius: 12px;
+  border: 1px solid #dce9e7;
+  border-radius: 10px;
   padding: 20px;
+  background-color: #fbfdfd;
 }
 
 .paymentMethod {
@@ -167,18 +207,31 @@ hr {
   gap: 10px;
   align-items: center;
   cursor: pointer;
+  color: #29464b;
+  font-size: 14px;
+}
+
+.paymentMethod input {
+  accent-color: #168b91;
 }
 
 .FormSubmitBtn {
   width: 300px;
-  border-radius: 30px;
-  min-height: 42px;
+  border-radius: 8px;
+  min-height: 44px;
   font-size: 1rem;
-  background-color: #ffce12;
+  font-weight: 600;
+  background-color: #168b91;
+  color: #ffffff;
   outline: none;
-  border: 2px solid #ffce12;
+  border: 1px solid #168b91;
   margin-top: 25px;
   cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.FormSubmitBtn:hover {
+  background-color: #126f75;
 }
 
 .FormSubmitBtn:disabled {
@@ -191,13 +244,15 @@ hr {
   padding: 15px 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
 .orderSummary > div {
   display: flex;
   justify-content: space-between;
   gap: 20px;
+  color: #647a7c;
+  font-size: 14px;
 }
 
 .orderSummary p {
@@ -206,21 +261,25 @@ hr {
 
 .orderSummary h2 {
   margin: 0;
+  color: #152e35;
 }
 
 .selectedAddressSummary {
   margin-top: 25px;
   padding-top: 20px;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid #dce9e7;
 }
 
 .selectedAddressSummary h3 {
   margin-bottom: 10px;
+  color: #152e35;
+  font-size: 1rem;
 }
 
 .selectedAddressSummary p {
-  color: #444;
-  line-height: 1.5;
+  color: #647a7c;
+  line-height: 1.6;
+  font-size: 14px;
 }
 
 .loading,
@@ -231,16 +290,21 @@ hr {
   align-items: center;
   justify-content: center;
   text-align: center;
+  color: #152e35;
 }
 
 .emptyCheckout p {
-  color: #666;
+  color: #718486;
 }
 
 @media (max-width: 900px) {
   .checkoutCnt {
     flex-direction: column;
     margin: 10px;
+  }
+
+  .left {
+    width: 100%;
   }
 
   .right {
@@ -257,6 +321,11 @@ hr {
     gap: 10px;
   }
 
+  .addressCnt,
+  .PaymentOptionCnt {
+    padding: 16px;
+  }
+
   .paymentMethodForm {
     margin: 10px 0;
     padding: 15px;
@@ -264,5 +333,9 @@ hr {
 
   .FormSubmitBtn {
     width: 100%;
+  }
+
+  .addressOption {
+    padding: 13px;
   }
 }
